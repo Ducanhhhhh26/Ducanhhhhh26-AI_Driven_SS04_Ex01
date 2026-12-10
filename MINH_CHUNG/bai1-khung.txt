@@ -1,0 +1,16 @@
+ĐẠT  Có nhãn "Mục tiêu:" ở đầu dòng
+ĐẠT  Có nhãn "Bối cảnh:" ở đầu dòng
+ĐẠT  Có nhãn "Ràng buộc:" ở đầu dòng
+ĐẠT  Có nhãn "Tiêu chí hoàn thành:" ở đầu dòng
+ĐẠT  Bốn nhãn theo đúng thứ tự
+ĐẠT  Mục tiêu đã được điền (không còn "...")
+ĐẠT  Bối cảnh đã được điền (không còn "...")
+ĐẠT  Ràng buộc đã được điền (không còn "...")
+ĐẠT  Tiêu chí hoàn thành có 3 đến 5 gạch (đang có 4)
+ĐẠT  Không còn gạch "..." chưa điền
+ĐẠT  Mỗi gạch tiêu chí có một lệnh dạng `node todo.js ...` trong dấu backtick
+ĐẠT  Không có gạch quá chung chung hoặc quá ngắn (dưới 25 ký tự)
+
+Hình thức khung ổn. Nhớ tự kiểm phần nội dung theo danh sách cuối đề.
+
+Mã thoát: 0
